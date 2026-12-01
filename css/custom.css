@@ -31,3 +31,34 @@
 .resume-header ul {
   margin: 4px 0;
 }
+
+/* Homepage: resume first, then articles */
+.home-section-title {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0 0 16px;
+  padding-left: 12px;
+  border-left: 5px solid #49b1f5;
+  line-height: 1.4;
+}
+
+#recent-posts > #page.home-resume {
+  margin-bottom: 30px;
+}
+
+#recent-posts > #page.home-resume > #article-container {
+  background: var(--card-bg);
+  border-radius: 12px;
+  box-shadow: var(--card-box-shadow);
+  padding: 36px 40px;
+}
+
+@media screen and (max-width: 768px) {
+  #recent-posts > #page.home-resume > #article-container {
+    padding: 20px 14px;
+  }
+}
+
+.home-articles-title {
+  margin-top: 10px;
+}
